@@ -1,0 +1,22 @@
+{
+  "name": "iot-sensor-monitoring",
+  "version": "1.0.0",
+  "description": "He thong giam sat cam bien IoT theo thoi gian thuc",
+  "main": "src/api/server.js",
+  "scripts": {
+    "start:api": "node src/api/server.js",
+    "start:worker": "node src/worker/monitorWorker.js",
+    "start:notify": "node src/notification/notificationService.js",
+    "start:sim": "node src/simulator/sensorSimulator.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "sql.js": "^1.17.0",
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
